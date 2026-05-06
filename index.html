@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>公益講座俄羅斯方塊</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app" aria-label="俄羅斯方塊單機遊戲">
+    <section class="play-area">
+      <canvas id="board" width="300" height="600" aria-label="遊戲棋盤"></canvas>
+      <div id="overlay" class="overlay">
+        <h1>俄羅斯方塊</h1>
+        <p>按開始遊戲，或按空白鍵開始。</p>
+        <button id="startButton" type="button">開始遊戲</button>
+      </div>
+    </section>
+
+    <aside class="panel" aria-label="遊戲資訊">
+      <div class="brand">公益講座版</div>
+      <div class="stats">
+        <div>
+          <span>分數</span>
+          <strong id="score">0</strong>
+        </div>
+        <div>
+          <span>消除行數</span>
+          <strong id="lines">0</strong>
+        </div>
+        <div>
+          <span>等級</span>
+          <strong id="level">1</strong>
+        </div>
+      </div>
+
+      <div class="next-box">
+        <span>下一個</span>
+        <canvas id="next" width="120" height="120" aria-label="下一個方塊"></canvas>
+      </div>
+
+      <div class="controls" aria-label="操作鍵">
+        <div><kbd>←</kbd><kbd>→</kbd><span>左右移動</span></div>
+        <div><kbd>↓</kbd><span>加速下落</span></div>
+        <div><kbd>↑</kbd><span>旋轉</span></div>
+        <div><kbd>Space</kbd><span>直接落下 / 開始</span></div>
+        <div><kbd>P</kbd><span>暫停</span></div>
+      </div>
+
+      <div class="touch-controls" aria-label="觸控操作">
+        <button id="leftButton" type="button">←</button>
+        <button id="rotateButton" type="button">↻</button>
+        <button id="rightButton" type="button">→</button>
+        <button id="dropButton" type="button">落下</button>
+      </div>
+    </aside>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
